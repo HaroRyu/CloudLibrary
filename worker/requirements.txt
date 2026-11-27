@@ -1,0 +1,4 @@
+psycopg[binary]==3.2.9
+boto3==1.38.23
+celery[redis]==5.5.2
+reportlab==4.4.1

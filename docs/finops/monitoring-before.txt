@@ -1,0 +1,6 @@
+NAME                            CPU(cores)   MEMORY(bytes)   
+alloy-7c4d54844c-l5zpn          8m           48Mi            
+grafana-7cc6dc59fc-7xlw5        14m          219Mi           
+loki-0                          10m          126Mi           
+loki-gateway-5c46b998dd-xr5lq   1m           18Mi            
+prometheus-77597d875c-czkgt     5m           24Mi            

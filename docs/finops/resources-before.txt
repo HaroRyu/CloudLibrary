@@ -1,0 +1,7 @@
+NAME       CPU_REQUEST   CPU_LIMIT   RAM_REQUEST   RAM_LIMIT
+backend    50m           500m        64Mi          512Mi
+frontend   50m           200m        64Mi          128Mi
+minio      50m           500m        64Mi          512Mi
+postgres   50m           500m        64Mi          512Mi
+redis      50m           250m        64Mi          256Mi
+worker     50m           500m        64Mi          512Mi

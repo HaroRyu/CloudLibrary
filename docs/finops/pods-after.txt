@@ -1,0 +1,9 @@
+NAME                        CPU(cores)   MEMORY(bytes)   
+backend-554474c85-4wdvl     212m         69Mi            
+backend-554474c85-kpgmj     119m         70Mi            
+backend-554474c85-tfd8t     89m          73Mi            
+frontend-74f776d499-ttr94   103m         16Mi            
+minio-766c9b8674-lv5sl      1m           67Mi            
+postgres-56985f88df-h98sd   7m           23Mi            
+redis-5844449bf4-4dhx5      5m           4Mi             
+worker-fb55588df-5xlb5      2m           72Mi            

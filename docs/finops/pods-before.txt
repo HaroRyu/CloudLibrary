@@ -1,0 +1,7 @@
+NAME                        CPU(cores)   MEMORY(bytes)   
+backend-744df46f-j2zgf      4m           73Mi            
+frontend-684f5cd68b-bcd26   1m           11Mi            
+minio-5fbb467bf5-jtvzn      3m           72Mi            
+postgres-74bf96c7c-d566g    7m           53Mi            
+redis-746f7799b9-bkhs6      5m           6Mi             
+worker-8b99cd4df-vv76d      2m           78Mi            

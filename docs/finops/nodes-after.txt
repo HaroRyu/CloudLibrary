@@ -1,0 +1,2 @@
+NAME                         CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+cloudlibrary-control-plane   1569m        13%      2625Mi          34%         

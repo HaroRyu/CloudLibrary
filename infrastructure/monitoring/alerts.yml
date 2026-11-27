@@ -1,0 +1,11 @@
+groups:
+  - name: library
+    rules:
+      - alert: LibraryApiDown
+        expr: (max(up{job="library"}) == 0) or absent(up{job="library"})
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "API CloudLibrary inaccessible"
+          description: "Aucune instance du backend ne répond depuis une minute."

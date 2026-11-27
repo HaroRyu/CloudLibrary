@@ -1,0 +1,3 @@
+cloudlibrary-backend:optimized 75649850
+cloudlibrary-worker:optimized 83068320
+cloudlibrary-frontend:baseline 28832312

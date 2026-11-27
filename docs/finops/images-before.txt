@@ -1,0 +1,3 @@
+cloudlibrary-backend:baseline 88688455
+cloudlibrary-worker:baseline 88686277
+cloudlibrary-frontend:baseline 28832312

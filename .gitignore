@@ -1,0 +1,47 @@
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+tfplan
+*.tfplan
+crash.log
+crash.*.log
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ruff_cache/
+
+# Securite
+*.pem
+*.key
+*.p12
+*.pfx
+kubeconfig
+kubeconfig.yaml
+*-secrets.yaml
+
+# Archives Docker
+*.tar
+
+# Environnement de developpement
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+infrastructure/security/tls/
